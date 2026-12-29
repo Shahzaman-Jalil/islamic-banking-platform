@@ -16,3 +16,7 @@ def test_same_seed_same_data():
 def test_city_valid():
     cities = {c["city"] for c in generate_customers(500)}
     assert cities <= {"Karachi", "Lahore", "Sukkur", "Khairpur", "Islamabad"}
+
+def test_segment_valid():
+    segments = {c["segment"] for c in generate_customers(500)}
+    assert segments == {"Retail", "SME"}

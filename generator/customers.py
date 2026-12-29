@@ -23,6 +23,7 @@ def generate_customers(n, seed=42):
             "full_name": f"{rng.choice(FIRST_NAMES)} {rng.choice(LAST_NAMES)}",
             "date_of_birth": dob,
             "city": rng.choice(CITIES),
+            "segment": segment,
             "created_at": joined,
             "updated_at": joined,
         })
